@@ -28,7 +28,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rishabh-chaurasia-tech/Rishabh-chaurasia-tech/main/profile/cards/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rishabh-chaurasia-tech/Rishabh-chaurasia-tech/main/profile/cards/stats-light.svg">
-  <img alt="GitHub statistics (sample data). Sample placeholder values, not real statistics. Stars: 24. Commits, last year: 312. Pull requests: 9. Issues: 4. Repositories: 14." src="https://raw.githubusercontent.com/Rishabh-chaurasia-tech/Rishabh-chaurasia-tech/main/profile/cards/stats-light.svg" width="846">
+  <img alt="GitHub statistics. Stars: 0. Commits, last year: 6. Pull requests: 0. Issues: 0. Repositories: 4." src="https://raw.githubusercontent.com/Rishabh-chaurasia-tech/Rishabh-chaurasia-tech/main/profile/cards/stats-light.svg" width="846">
 </picture>
 </p>
 
@@ -36,7 +36,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rishabh-chaurasia-tech/Rishabh-chaurasia-tech/main/profile/cards/languages-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rishabh-chaurasia-tech/Rishabh-chaurasia-tech/main/profile/cards/languages-light.svg">
-  <img alt="Top languages (sample data). Sample placeholder values, not real statistics. HTML 46.0 percent, CSS 38.0 percent, JavaScript 9.0 percent, C++ 5.0 percent, Other 2.0 percent." src="https://raw.githubusercontent.com/Rishabh-chaurasia-tech/Rishabh-chaurasia-tech/main/profile/cards/languages-light.svg" width="846">
+  <img alt="Top languages. JavaScript 71.2 percent, HTML 19.7 percent, CSS 9.1 percent." src="https://raw.githubusercontent.com/Rishabh-chaurasia-tech/Rishabh-chaurasia-tech/main/profile/cards/languages-light.svg" width="846">
 </picture>
 </p>
 
@@ -44,7 +44,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rishabh-chaurasia-tech/Rishabh-chaurasia-tech/main/profile/cards/streak-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rishabh-chaurasia-tech/Rishabh-chaurasia-tech/main/profile/cards/streak-light.svg">
-  <img alt="Contribution streak (sample data). Sample placeholder values, not real statistics. Current streak 2 days. Longest streak 9 days. 554 contributions in the last 26 weeks, shown as a red heatmap." src="https://raw.githubusercontent.com/Rishabh-chaurasia-tech/Rishabh-chaurasia-tech/main/profile/cards/streak-light.svg" width="846">
+  <img alt="Contribution streak. Current streak 1 days. Longest streak 2 days. 10 contributions in the last 26 weeks, shown as a red heatmap." src="https://raw.githubusercontent.com/Rishabh-chaurasia-tech/Rishabh-chaurasia-tech/main/profile/cards/streak-light.svg" width="846">
 </picture>
 </p>
 
