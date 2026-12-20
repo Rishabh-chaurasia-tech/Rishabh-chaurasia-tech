@@ -1,0 +1,13 @@
+{
+  "source": "sample",
+  "note": "SAMPLE DATA. These numbers are placeholders, not real GitHub statistics. Run profile/fetch.mjs with a GITHUB_TOKEN to replace them.",
+  "stats": { "stars": 24, "commits": 312, "prs": 9, "issues": 4, "repos": 14 },
+  "languages": [
+    { "name": "HTML", "bytes": 46000 },
+    { "name": "CSS", "bytes": 38000 },
+    { "name": "JavaScript", "bytes": 9000 },
+    { "name": "C++", "bytes": 5000 },
+    { "name": "Other", "bytes": 2000 }
+  ],
+  "calendarSeed": 2026
+}
