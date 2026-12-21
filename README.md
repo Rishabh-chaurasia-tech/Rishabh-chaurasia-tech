@@ -36,7 +36,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rishabh-chaurasia-tech/Rishabh-chaurasia-tech/main/profile/cards/languages-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rishabh-chaurasia-tech/Rishabh-chaurasia-tech/main/profile/cards/languages-light.svg">
-  <img alt="Top languages. JavaScript 71.2 percent, HTML 19.7 percent, CSS 9.1 percent." src="https://raw.githubusercontent.com/Rishabh-chaurasia-tech/Rishabh-chaurasia-tech/main/profile/cards/languages-light.svg" width="846">
+  <img alt="Top languages. JavaScript 71.4 percent, HTML 19.5 percent, CSS 9.1 percent." src="https://raw.githubusercontent.com/Rishabh-chaurasia-tech/Rishabh-chaurasia-tech/main/profile/cards/languages-light.svg" width="846">
 </picture>
 </p>
 
