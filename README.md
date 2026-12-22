@@ -44,7 +44,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rishabh-chaurasia-tech/Rishabh-chaurasia-tech/main/profile/cards/streak-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rishabh-chaurasia-tech/Rishabh-chaurasia-tech/main/profile/cards/streak-light.svg">
-  <img alt="Contribution streak. Current streak 1 days. Longest streak 2 days. 10 contributions in the last 26 weeks, shown as a red heatmap." src="https://raw.githubusercontent.com/Rishabh-chaurasia-tech/Rishabh-chaurasia-tech/main/profile/cards/streak-light.svg" width="846">
+  <img alt="Contribution streak. Current streak 0 days. Longest streak 2 days. 10 contributions in the last 26 weeks, shown as a red heatmap." src="https://raw.githubusercontent.com/Rishabh-chaurasia-tech/Rishabh-chaurasia-tech/main/profile/cards/streak-light.svg" width="846">
 </picture>
 </p>
 
